@@ -1,0 +1,380 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.header h2 {
+  margin: 10px 0 0 0;
+  font-size: 1.5em;
+  font-weight: normal;
+}
+
+.mainContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.scheduleSection,
+.todoSection {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.scheduleSection h3,
+.todoSection h3 {
+  margin-top: 0;
+  color: #667eea;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.scheduleGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dayRow {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 15px;
+  align-items: start;
+}
+
+.dayLabel {
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #667eea;
+  padding: 10px;
+  background: #f0f0f0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.classesContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.classCard {
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.classCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-color: #667eea;
+}
+
+.className {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 0.95em;
+}
+
+.classTime {
+  font-size: 0.85em;
+  color: #333;
+  margin-bottom: 3px;
+}
+
+.classInfo {
+  font-size: 0.8em;
+  color: #666;
+}
+
+.noClass {
+  padding: 15px;
+  text-align: center;
+  color: #999;
+  font-style: italic;
+}
+
+.todoContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.courseHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eee;
+}
+
+.courseHeader h4 {
+  margin: 0;
+  color: #667eea;
+  font-size: 1.2em;
+}
+
+.closeBtn {
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 1.2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.closeBtn:hover {
+  background: #ff3838;
+  transform: rotate(90deg);
+}
+
+.courseInfo {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9em;
+}
+
+.courseInfo p {
+  margin: 5px 0;
+}
+
+.addTaskForm {
+  display: flex;
+  gap: 10px;
+}
+
+.taskInput {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95em;
+  transition: border-color 0.3s ease;
+}
+
+.taskInput:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.dateInput {
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.9em;
+  transition: border-color 0.3s ease;
+}
+
+.dateInput:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.addBtn {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.addBtn:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+}
+
+.tasksList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.taskItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.taskItem:hover {
+  background: #e9ecef;
+}
+
+.taskCheckbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.taskContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.taskCompleted {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.taskDueDate {
+  font-size: 0.85em;
+  color: #667eea;
+}
+
+.deleteBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2em;
+  padding: 5px;
+  transition: transform 0.3s ease;
+}
+
+.deleteBtn:hover {
+  transform: scale(1.2);
+}
+
+.noTasks {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 20px;
+}
+
+.selectPrompt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 300px;
+  text-align: center;
+  color: #999;
+  font-size: 1.1em;
+}
+
+.allCoursesSection {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.allCoursesSection h3 {
+  margin-top: 0;
+  color: #667eea;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.coursesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.courseCard {
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.courseCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.courseCard h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.1em;
+}
+
+.courseCard p {
+  margin: 5px 0;
+  opacity: 0.9;
+  font-size: 0.9em;
+}
+
+.taskCount {
+  margin-top: 10px;
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+.completedCount {
+  color: #90EE90;
+}
+
+@media (max-width: 1024px) {
+  .mainContent {
+    grid-template-columns: 1fr;
+  }
+  
+  .dayRow {
+    grid-template-columns: 80px 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  
+  .header h1 {
+    font-size: 1.5em;
+  }
+  
+  .header h2 {
+    font-size: 1.2em;
+  }
+  
+  .coursesGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .addTaskForm {
+    flex-direction: column;
+  }
+}
