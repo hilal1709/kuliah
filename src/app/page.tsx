@@ -95,23 +95,20 @@ export default function Home() {
       day: 'Senin',
       classes: [
         { name: 'Manajemen Proyek TI', time: '07:30 - 08:20', slot: 1, color: '#90EE90' },
-        { name: 'Simulasi & Redesain Proses Bisnis', time: '10:00 - 11:40', slot: 4, span: 2, color: '#DA70D6' },
-        { name: 'Simulasi & Redesain Proses Bisnis', time: '14:10 - 15:00', slot: 7, color: '#DA70D6' }
+        { name: 'Simulasi & Redesain Proses Bisnis', time: '13:20 - 15:30', slot: 4, span: 2, color: '#DA70D6' },
       ]
     },
     {
       day: 'Selasa',
       classes: [
-        { name: 'Sistem Dinamik', time: '10:10 - 10:00', slot: 3, span: 2, color: '#90EE90' },
-        { name: 'Penambangan Data', time: '13:20 - 14:10', slot: 7, color: '#6495ED' },
-        { name: 'Penambangan Data', time: '16:20 - 17:10', slot: 9, color: '#6495ED' }
+        { name: 'Sistem Dinamik', time: '10:00 - 12:30', slot: 3, span: 2, color: '#90EE90' },
+        { name: 'Penambangan Data', time: '12:30 - 15:10', slot: 7, color: '#6495ED' },
       ]
     },
     {
       day: 'Rabu',
       classes: [
         { name: 'Visualisasi dan Analisis Data', time: '14:10 - 15:00', slot: 7, color: '#6495ED' },
-        { name: 'Visualisasi dan Analisis Data', time: '15:00 - 15:50', slot: 8, color: '#7FFF00' },
         { name: 'Audit TI', time: '16:20 - 18:00', slot: 10, span: 2, color: '#DA70D6' }
       ]
     },
@@ -122,17 +119,6 @@ export default function Home() {
         { name: 'Perencanaan Strategis SI', time: '14:10 - 15:50', slot: 7, span: 2, color: '#00CED1' }
       ]
     },
-    {
-      day: 'Jumat',
-      classes: [
-        { name: 'Kewarganegaraan', time: '07:30 - 08:20', slot: 1, color: '#FFFF99' }
-      ]
-    },
-    {
-      day: 'Sabtu',
-      classes: []
-    }
-  ]
 
   const addTask = (courseName: string) => {
     if (newTask.trim() === '') return
